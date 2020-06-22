@@ -13,3 +13,8 @@ circleCI2.0はここからhttps://circleci.com/docs/2.0/docker-image-tags.json<b
 Laravel7.16のこのブランチでは`package.json`がNPMのcomposerっぽかったので<br>
 それに変更したらエラーが通った。とりあえずNPM探して、そのファイル名に変更する。<br>
 
+## circleCIと接続する前にmysqlと接続
+circleCIと接続するときにmysqlと接続していないとエラーが出る。<br>
+`config/database.php`のconnectionにcircle-testを追加する。<br>
+https://qiita.com/kazuhei/items/29ee2c3cbd5960814959<br><br>
+
